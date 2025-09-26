@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "product-1",
+      "description": "A modern wireless headphone.",
+      "imageUrl": "https://images.unsplash.com/photo-1598331668826-20cecc596b86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3aXJlbGVzcyUyMGhlYWRwaG9uZXN8ZW58MHx8fHwxNzU4ODAxMTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireless headphones"
+    },
+    {
+      "id": "product-2",
+      "description": "A sleek smartwatch with a black band.",
+      "imageUrl": "https://images.unsplash.com/photo-1523395243481-163f8f6155ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbWFydHdhdGNofGVufDB8fHx8MTc1ODgwOTE0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch"
+    },
+    {
+      "id": "product-3",
+      "description": "A professional-grade camera.",
+      "imageUrl": "https://images.unsplash.com/photo-1615747873253-4c4ad5633311?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkc2xyJTIwY2FtZXJhfGVufDB8fHx8MTc1ODgxNjk5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dslr camera"
+    },
+    {
+      "id": "product-4",
+      "description": "A comfortable and stylish backpack.",
+      "imageUrl": "https://images.unsplash.com/photo-1665378120174-ee246def4d7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxibGFjayUyMGJhY2twYWNrfGVufDB8fHx8MTc1ODg1NjQxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black backpack"
+    },
+    {
+      "id": "product-5",
+      "description": "A reusable stainless steel water bottle.",
+      "imageUrl": "https://images.unsplash.com/photo-1530711654140-23ef9ad45094?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3YXRlciUyMGJvdHRsZXxlbnwwfHx8fDE3NTg3OTc0NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "water bottle"
+    },
+    {
+      "id": "product-6",
+      "description": "A portable bluetooth speaker.",
+      "imageUrl": "https://images.unsplash.com/photo-1582978571763-2d039e56f0c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxibHVldG9vdGglMjBzcGVha2VyfGVufDB8fHx8MTc1ODc4MDM4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bluetooth speaker"
+    },
+    {
+      "id": "product-7",
+      "description": "A leather-bound notebook.",
+      "imageUrl": "https://images.unsplash.com/photo-1668894333452-d1c98b8c8913?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsZWF0aGVyJTIwbm90ZWJvb2t8ZW58MHx8fHwxNzU4NzkyODMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather notebook"
+    },
+    {
+      "id": "product-8",
+      "description": "A set of premium coffee beans.",
+      "imageUrl": "https://images.unsplash.com/photo-1513530176992-0cf39c4cbed4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb2ZmZWUlMjBiZWFuc3xlbnwwfHx8fDE3NTg4MTY2ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee beans"
+    }
+  ]
 }
